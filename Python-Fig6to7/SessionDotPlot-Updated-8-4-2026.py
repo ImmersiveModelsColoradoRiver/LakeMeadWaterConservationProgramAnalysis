@@ -260,7 +260,7 @@ elev_labels = [
 ]
 
 # Apply labels
-ax_top.set_xticklabels(elev_labels, fontsize=18, fontweight='bold')
+ax_top.set_xticklabels(elev_labels, fontsize=16, fontweight='bold')
 
 # Label the top axis
 ax_top.set_xlabel('Chosen Protection Elevation (feet)',

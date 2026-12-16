@@ -234,7 +234,7 @@ storage_labels = [f"{s:.1f}" for s in unique_storage]
 ax.set_xticks(unique_storage)
 
 # Set tick labels
-ax.set_xticklabels(storage_labels, fontsize=18, fontweight='bold')
+ax.set_xticklabels(storage_labels, fontsize=14, fontweight='bold')
 
 # Format y-axis tick labels
 plt.yticks(fontsize=18, fontweight='bold')
@@ -260,7 +260,7 @@ elev_labels = [
 ]
 
 # Apply labels
-ax_top.set_xticklabels(elev_labels, fontsize=16, fontweight='bold')
+ax_top.set_xticklabels(elev_labels, fontsize=14, fontweight='bold')
 
 # Label the top axis
 ax_top.set_xlabel('Chosen Protection Elevation (feet)',
@@ -283,7 +283,7 @@ ax.set_ylim(bottom=0)
 plt.tight_layout()
 
 # Save the figure
-plt.savefig("SessionDotPlotUpdated-8-4-2026.png", dpi=200)
+plt.savefig("Figure7-SessionDotPlotUpdated-8-4-2026.png", dpi=200)
 
 # Display the figure
 plt.show()

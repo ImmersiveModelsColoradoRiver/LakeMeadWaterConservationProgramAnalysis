@@ -329,7 +329,7 @@ ax2.tick_params(axis='y', labelsize=17)
 ax1.legend(loc='best', fontsize=17, frameon=True)
 
 # Save the figure
-plt.savefig('TimeSeries-2026-3-17.png')
+plt.savefig('Figure6-TimeSeries-2026-3-17.png')
 
 # Display the figure
 plt.show()
